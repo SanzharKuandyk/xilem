@@ -540,8 +540,8 @@ pub trait Widget: AsDynWidget + Any {
     ///
     /// **pos** - the mouse position in the window's coordinate space,
     /// e.g. `(0,0)` is the top-left corner of the window.
-    fn get_cursor(&self, ctx: &QueryCtx<'_>, pos: Point) -> CursorIcon {
-        CursorIcon::Default
+    fn get_cursor(&self, ctx: &QueryCtx<'_>, pos: Point) -> Option<CursorIcon> {
+        Some(CursorIcon::Default)
     }
 
     // --- Auto-generated implementations ---

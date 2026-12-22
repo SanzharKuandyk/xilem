@@ -814,7 +814,7 @@ impl<W: Widget> TestHarness<W> {
     ///
     /// The cursor icon is the icon that would be displayed to indicate the mouse
     /// position in a visual environment.
-    pub fn cursor_icon(&self) -> CursorIcon {
+    pub fn cursor_icon(&self) -> Option<CursorIcon> {
         self.render_root.cursor_icon()
     }
 

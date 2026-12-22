@@ -26,6 +26,7 @@ pub struct Window {
     pub(crate) event_reducer: WindowEventReducer,
     pub(crate) render_root: RenderRoot,
     pub(crate) base_color: Color,
+    pub(crate) cursor_visible: bool,
 }
 
 /// A container for a window yet to be created.
@@ -101,6 +102,7 @@ impl Window {
                 },
             ),
             base_color,
+            cursor_visible: true,
         }
     }
 
@@ -128,6 +130,7 @@ impl Debug for Window {
             .field("event_reducer", &self.event_reducer)
             .field("render_root", &self.render_root)
             .field("base_color", &self.base_color)
+            .field("cursor_visible", &self.cursor_visible)
             .finish_non_exhaustive()
     }
 }
